@@ -1,7 +1,7 @@
 <p align="center"><img src="imagenes/icono.png" width="96" alt="Ícono de Ehécatl"></p>
 <h1 align="center">Ehécatl</h1>
 <p align="center">Fondos de pantalla animados para Windows 10 y 11 (64 bits).<br><b>No se instala y no pide permiso de administrador.</b></p>
-<h3 align="center"><a href="https://github.com/Cuuubeee/ehecatl-descargas/releases/download/v1.0.0/Ehecatl-1.0.0-Windows-x64.zip">⬇ Descargar para Windows (185 MB)</a></h3>
+<h3 align="center"><a href="https://github.com/Cuuubeee/ehecatl-descargas/releases/latest/download/Ehecatl-Windows.zip">⬇ Descargar para Windows (185 MB)</a></h3>
 
 <table align="center">
 <tr>
